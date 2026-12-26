@@ -1,0 +1,7 @@
+{
+ "rewrites": [
+  {"source": "/(sell|value|list|market|district|requests|saved|map|privacy|about|contact-us)", "destination": "/index.html"},
+  {"source": "/listing/:ref", "destination": "/index.html"}
+ ],
+ "headers":[{"source":"/(.*)","headers":[{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"},{"key":"X-Content-Type-Options","value":"nosniff"}]}]
+}
